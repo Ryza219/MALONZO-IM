@@ -1,0 +1,5 @@
+Ryza A. Malonzo
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDYjA9l/+ThSXBF/Sz+yoHsP9lCGR+E1wqy5B7VT3k5oSIA4B2qQwhhSGRuq9RkGwhDoRb7eQloeNHUngGmEpvdiKtKknpG3jjGKQdtHa4Gj1GcT26jW5uAHaqWhJ6IzGmhMDuRMV5E8eg0+nZbM8Kb6XBmA2s0dm7zFfOmOiprxGCb1APOAC6w6mkMH3zPAtK8xE9Czg08RfC+zjNZ8lzZyiI73yIhIPDCG0oXJFaoqUi8+38QMp20U5CMP35M0+faOH/CDbPswkGp1OmpT53SDxnDlZ1Bg5Bma0uOyf3HEKGzY0Gie9Luuevs25ozPG62x2+Cmi06zyAUrPpVx3suidoBrH1WMt0ZPfmUS94jkcZzahFpn30a+iA4llcKCQc9R4dmQ2RhjQaMnXZbRcMAJcSqy9byvmVUo7wNmguZ6oqT5NjGljRtHyCUczXUeMA9sVVGIZw0RTJSOECe0GF6Unw3t1uLRMfdCvVMv64KjSk3SnPOOtgXbNmPHLCU8mc= Ciscolab1_PC1@Ciscolab1-39
+
+    git config --global user.name "Ryza Malonzo"
+    git config --global user.email "ramalonzo.student@ua.edu.ph"
